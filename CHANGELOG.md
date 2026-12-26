@@ -1,5 +1,19 @@
 # Notes de mise à jour
 
+## [0.2.6] - 2026-12-26
+
+### Nouveautés
+- **Overlay en jeu** : le lobby s'affiche par-dessus Valorant, sans Alt-Tab (rangs, Sightline Rating, smurfs, groupes et probabilité de victoire). Il apparaît tout seul au début de la sélection d'agent et de la partie, puis avec la touche F8. Touche et affichage au choix dans Paramètres → Overlay en jeu. Valorant doit être en « Plein écran fenêtré ».
+- **Boucliers anti-dérank** : le nombre affiché est maintenant le vrai, donné par Riot, et non plus une estimation.
+
+### Améliorations
+- **Anglais** : toute l'application est traduite, y compris les messages d'erreur, les patchnotes de Valorant, les notes de mise à jour et le menu près de l'horloge.
+- Les données des joueurs du lobby ne sont plus demandées qu'une seule fois à Riot : affichage plus rapide.
+
+### Corrections
+- **Calibration** : le nombre d'échantillons pouvait retomber à zéro au lancement, le temps de relire tous les matchs en cache. Il est maintenant conservé d'un lancement à l'autre.
+- En anglais, les passes en cours n'affichaient pas leur progression.
+
 ## [0.2.5] - 2026-11-05
 
 ### Corrections
